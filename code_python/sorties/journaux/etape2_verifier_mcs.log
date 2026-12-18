@@ -1,0 +1,113 @@
+
+==============================================================================
+A. Comptabilité de la MCS
+==============================================================================
+--> A1 Équilibre de chaque compte (max |ligne - colonne|) : OK | valeur 1.164e-10 | tolérance 1e-06
+    47 comptes ; pire : I,IND
+    Consommation finale USE_x x P = I x AG                                 72 cellules, écart max 5.82e-11 (ser/hu60)
+    Aucune consommation finale des entreprises (USE_S11/S12 x P = 0)       24 cellules, écart max 0.00e+00 (agr/USE_S11)
+    Consommations intermédiaires P x A = I x J                            120 cellules, écart max 4.55e-13 (ppr/iaa)
+    Production A x P = J x I + J x X                                      120 cellules, écart max 5.82e-11 (agr/agr)
+    Facteurs et TIP : LAB, CAPITAL, PRODTAX x A                            30 cellules, écart max 0.00e+00 (LAB/agr)
+    FBCF P x FBCF = I x INV                                                12 cellules, écart max 0.00e+00 (agr)
+    Stocks somme des P x CAP_s = I x VSTK                                  12 cellules, écart max 0.00e+00 (agr)
+    Marges P_CTR x P (hors diagonale) = I,CTR x I                          11 cellules, écart max 0.00e+00 (agr)
+    Impôts nets PRIM_S13 x P = TI + TM                                     12 cellules, écart max 3.64e-12 (iaa)
+    Importations ROW_CUR x P = ROW x I + réexportations                    12 cellules, écart max 3.64e-12 (but)
+    Exportations P x ROW_CUR = X x ROW + réexportations                    12 cellules, écart max 5.82e-11 (ind)
+    Revenus des facteurs par agent (PRIM_x / ROW_CUR x LAB, CAPITAL)       16 cellules, écart max 5.82e-11 (hu60/LAB)
+    Épargne B8 CAP_x x USE_x = INV x AG (et ROW_CAP x ROW_CUR)              8 cellules, écart max 3.64e-12 (hu40)
+    Transferts courants entre agents (+ TD pour l'État)                    56 cellules, écart max 1.46e-11 (gvt<-hu60)
+    Source MCS_projet12 = MCS_agg12.csv                                   522 cellules, écart max 1.16e-10 (-)
+--> A2 Conservation par rapport à la source (14 blocs + CSV) : OK | valeur 1.164e-10 | tolérance 1e-06
+    pire bloc : Source MCS_projet12 = MCS_agg12.csv (-)
+--> A3 PIB 3 optiques = 1 485 635 ; épargne (y c. RDM) = investissement : OK | valeur 1.164e-10 | tolérance 1e-06
+    PIB 1 485 635.000 / 1 485 635.000 / 1 485 635.000 (Controles!B11, B12, B17 = 1 485 635) ; S - I = 1.2e-10 ; épargne RDM 15 511
+    Subvention nette BUT : TI(BUT)                   PEP     -14 325.9770  repère     -14 325.9770  écart 3.6e-12  Butane!C43
+    TI(BUT) = -compensation + impôts positifs        PEP     -14 325.9770  repère     -14 325.9770  écart 3.6e-12  Butane!C14, C42
+    Importations BUT + réexportation                 PEP      16 406.0560  repère      16 406.0560  écart 3.6e-12  Butane!C34
+    Réexportation BUT (règle v1)                     PEP           0.0096  repère           0.0096  écart 0.0e+00  Butane!C35
+    Marges BUT                                       PEP       7 287.9307  repère       7 287.9307  écart 0.0e+00  Butane!C44
+    Emplois de BUT au prix d'acquisition             PEP       9 368.0000  repère       9 368.0000  écart 0.0e+00  Butane!C33
+    BUT consommé par l'agriculture                   PEP       3 653.5200  repère       3 653.5200  écart 0.0e+00  Butane!C48
+    Consommation de BUT HR40                         PEP         567.5971  repère         567.5971  écart 0.0e+00  Budgets!K7
+    Consommation de BUT HR60                         PEP       1 302.9854  repère       1 302.9854  écart 2.3e-13  Budgets!K8
+    Consommation de BUT HU40                         PEP       1 178.6891  repère       1 178.6891  écart 2.3e-13  Budgets!K9
+    Consommation de BUT HU60                         PEP       2 477.8484  repère       2 477.8484  écart 0.0e+00  Budgets!K10
+    Consommation des 4 groupes                       PEP     895 003.0000  repère     895 003.0000  écart 0.0e+00  Controles!B21
+    Consommation HR40                                PEP      44 200.2726  repère      44 200.2726  écart 1.5e-11  Budgets!E7
+    Consommation HR60                                PEP     161 607.1640  repère     161 607.1640  écart 2.9e-11  Budgets!E8
+    Consommation HU40                                PEP     118 942.3744  repère     118 942.3744  écart 0.0e+00  Budgets!E9
+    Consommation HU60                                PEP     570 253.1890  repère     570 253.1890  écart 0.0e+00  Budgets!E10
+    TOUR_EXT consommé par les ménages                PEP      28 478.0000  repère      28 478.0000  écart 3.6e-12  Controles!B25
+    TOUR_EXT HR40                                    PEP         150.9767  repère         150.9767  écart 2.8e-14  Budgets!M7
+    TOUR_EXT HR60                                    PEP       1 935.2464  repère       1 935.2464  écart 4.5e-13  Budgets!M8
+    TOUR_EXT HU40                                    PEP       1 900.1584  repère       1 900.1584  écart 0.0e+00  Budgets!M9
+    TOUR_EXT HU60                                    PEP      24 491.6185  repère      24 491.6185  écart 3.6e-12  Budgets!M10
+    Épargne HR40 = B8 de la source                   PEP       4 127.3525  repère       4 127.3525  écart 0.0e+00  Budgets!H7
+    Épargne HR60 = B8 de la source                   PEP       4 527.0824  repère       4 527.0824  écart 0.0e+00  Budgets!H8
+    Épargne HU40 = B8 de la source                   PEP      25 487.9399  repère      25 487.9399  écart 3.6e-12  Budgets!H9
+    Épargne HU60 = B8 de la source                   PEP      75 417.6252  repère      75 417.6252  écart 0.0e+00  Budgets!H10
+    Épargne ISBL = B8 de S15                         PEP       3 478.0000  repère       3 478.0000  écart 0.0e+00  MCS_projet12!BD68
+    IS : TD(FIRM) = TGR v1                           PEP      62 293.0000  repère      62 293.0000  écart 0.0e+00  construire_mcs.py HYP['IS']
+    IR : somme des TD(ménages) = TGR v1              PEP      50 731.0000  repère      50 731.0000  écart 0.0e+00  construire_mcs.py HYP['IR']
+    IR HR40 = 50 731 x clé TAX                       PEP         382.8252  repère         382.8252  écart 0.0e+00  reference_s14.json keys.TAX
+    IR HR60 = 50 731 x clé TAX                       PEP       4 455.5915  repère       4 455.5915  écart 0.0e+00  reference_s14.json keys.TAX
+    IR HU40 = 50 731 x clé TAX                       PEP       2 984.9559  repère       2 984.9559  écart 0.0e+00  reference_s14.json keys.TAX
+    IR HU60 = 50 731 x clé TAX                       PEP      42 907.6274  repère      42 907.6274  écart 0.0e+00  reference_s14.json keys.TAX
+    Pas d'IR pour ISBL                               PEP           0.0000  repère           0.0000  écart 0.0e+00  choix (aucun D5 S15)
+--> A4 Chiffres repères (33 : BUT, conso, TOUR_EXT, épargne B8, IS/IR) : OK | valeur 2.910e-11 | tolérance 1e-06
+    pire : Consommation HR60 (Budgets!E8)
+
+==============================================================================
+B. Cohérence économique
+==============================================================================
+--> B5 Cellules négatives (autorisées : TI(BUT) et négatifs de la v1 ; aucune épargne < 0) : OK | valeur 4.000000 | tolérance liste fermée
+    AG,TI x I,BUT = -14 325.977; AG,TI x I,AGR = -4 497.679; I,CTR x I,SER = -1 109.000; I,SER x OTH,VSTK = -15.000 ; épargnes négatives : aucune ; SH(HR60) = 4 527.082
+--> B6 Chaque branche : VA > 0 avec L > 0 et K > 0 : OK | valeur 4.000000 | tolérance > 0
+    plus petit facteur : PPR (L 44.0, K 4.0)
+--> B7 BUT et TOUR_EXT : ni production ni exportation, importations > 0, TOUR_EXT = 4 groupes, pas d'U99 : OK | valeur 0.000000 | tolérance 0
+    IM(BUT) 16 406.046 ; IM(TOUR_EXT) 28 478.000 ; emplois TOUR_EXT : AG,HR40, AG,HR60, AG,HU40, AG,HU60
+
+==============================================================================
+C. Modèle exter.py (MCS v2)
+==============================================================================
+  modèle construit en 37 s
+--> C9 donnees.py lit la v2 (10 J, 12 I, pas d'erreur 116) : OK | valeur 12.000000 | tolérance 10 J, 12 I
+    J 10, I 12, H ['hr40', 'hr60', 'hu40', 'hu60', 'isbl'], F ['firm'] ; 444 cellules ; étiquettes PARAG manquantes : aucune ; 16 EPS dans PARJ, PARI, PARJI, PARAG
+--> B8 Budget des ménages (Y - TD - TR - S = C) ; LES : parts > 0, 0 < CMIN < C : OK | valeur 1.164e-10 | tolérance 1e-06
+    écart budgétaire max 1.2e-10 ; parts marginales : 46 > 0, somme 1 à 2.2e-16 ; CMIN/C entre 0.594 et 0.838
+--> C10 Modèle carré et taille sous la limite de licence : OK | valeur 975.000000 | tolérance n_eq = n_var <= limite
+    975 équations, 975 variables ; licence GAMSPy académique (sans limite) ; au-delà de la limite du mode démo de GAMS (1 000) : non
+--> C11 Réplication (statut, itérations, résidu, LEON, écart par variable) : OK | valeur 0.000000 | tolérance 1e-06
+    statut Solved ; 0 itération(s) ; résidu max 2.5e-08 (EQ64(ppr)) ; LEON 0.0e+00 ; pire variable pt(min) ; 5 plus grands écarts : pt 0.0e+00, exd 0.0e+00, di 0.0e+00, dd 0.0e+00, cmin 0.0e+00
+--> C12 Homogénéité : e x 2 (G et CAB x 2) -> prix et valeurs x 2, volumes inchangés : OK | valeur 1.949e-09 | tolérance 1e-06
+    statut Solved ; 975 colonnes ; pire leon()
+--> C13 Choc butane 40 -> 50 DH via ttic(BUT) : demande BUT -, épargne publique +, revenu réel HR40/HU40 - : OK | valeur -4.091337 | tolérance signes attendus
+    statut Solved ; LEON 2.8e-04 (relatif 1.1e-09) ; ttic -0.6046 -> -0.5058 ; C(BUT) ménages -4.09 % ; IM(BUT) -2.50 % ; SG 46 198 -> 48 655 ; CTH réel : HR40 -0.157 %, HR60 -0.190 %, HU40 -0.161 %, HU60 -0.179 %, ISBL -0.095 % ; résultats : test_choc_v2.xlsx
+
+==============================================================================
+C14 - Non-régression v1
+==============================================================================
+--> C14 Non-régression : la v1 se calibre avec CONFIG v1, puis retour au CONFIG v2 : OK | valeur 4.640e-07 | tolérance 1e-06
+    v1 : statut Solved, 817 équations / 817 variables, I = 11, H = ['men'], LEON 3.2e-09, pire exd(btp) ; CONFIG v1 appliqué en mémoire (exter.py inchangé) ; exter.py pointe toujours sur la v2 : oui
+
+==============================================================================
+Bilan
+==============================================================================
+  A1   OK     Équilibre de chaque compte (max |ligne - colonne|)
+  A2   OK     Conservation par rapport à la source (14 blocs + CSV)
+  A3   OK     PIB 3 optiques = 1 485 635 ; épargne (y c. RDM) = investissement
+  A4   OK     Chiffres repères (33 : BUT, conso, TOUR_EXT, épargne B8, IS/IR)
+  B5   OK     Cellules négatives (autorisées : TI(BUT) et négatifs de la v1 ; aucune épargne < 0)
+  B6   OK     Chaque branche : VA > 0 avec L > 0 et K > 0
+  B7   OK     BUT et TOUR_EXT : ni production ni exportation, importations > 0, TOUR_EXT = 4 groupes, pas d'U99
+  B8   OK     Budget des ménages (Y - TD - TR - S = C) ; LES : parts > 0, 0 < CMIN < C
+  C9   OK     donnees.py lit la v2 (10 J, 12 I, pas d'erreur 116)
+  C10  OK     Modèle carré et taille sous la limite de licence
+  C11  OK     Réplication (statut, itérations, résidu, LEON, écart par variable)
+  C12  OK     Homogénéité : e x 2 (G et CAB x 2) -> prix et valeurs x 2, volumes inchangés
+  C13  OK     Choc butane 40 -> 50 DH via ttic(BUT) : demande BUT -, épargne publique +, revenu réel HR40/HU40 -
+  C14  OK     Non-régression : la v1 se calibre avec CONFIG v1, puis retour au CONFIG v2
+
+Résultats écrits dans MCS_PEP_2023_v2.xlsx, feuille Controles ; choc : test_choc_v2.xlsx

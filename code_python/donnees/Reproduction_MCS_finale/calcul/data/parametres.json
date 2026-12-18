@@ -1,0 +1,49 @@
+{
+  "vintage": "2023, base 2014",
+  "retrieved": "2026-11-06",
+  "trade_import_kusd": 1619323.46,
+  "trade_import_kg": 2762030000,
+  "trade_export_kusd": 0.95,
+  "trade_export_kg": 184,
+  "fx": 10.1314260970897,
+  "bottles12_million": 234.2,
+  "price12_dh": 40,
+  "subsidy_but_mdh": 16737,
+  "tic_dh_t": 46,
+  "vat_rate": 0.1,
+  "retail_margin_dh_t": 205.83,
+  "household_share": 0.59,
+  "other_share": 0.02,
+  "agri_vat_nondeductible": 1,
+  "other_vat_nondeductible": 0,
+  "tourism_2014": {
+    "accommodation": 11962,
+    "restaurants": 10088,
+    "transport": 14212,
+    "agencies": 1100,
+    "culture": 1017,
+    "recreation": 8032,
+    "characteristic_goods": 7256,
+    "other_goods": 19841
+  },
+  "tre_cd0": {
+    "margin_trade": 9710,
+    "margin_transport": 5920,
+    "vat_nondeductible": 7135,
+    "subsidies": 19237,
+    "other_taxes": 18972,
+    "import_duties": 55
+  },
+  "u99_outbound_mdh": 28478,
+  "u99_inbound_mdh": 112578,
+  "notes": {
+    "subsidy_but_mdh": "MEF charge annuelle de compensation. Affectation au D31 SNA supposée; différence de périmètre possible. Le reliquat CD0 de 2500 reste dans PPR.",
+    "household_share": "Cour des comptes 2014, estimation du ministère chargé de l’énergie, 59% ménages,39% agriculture,2% autres. Structure ancienne appliquée à 2023 par hypothèse.",
+    "vat_rate": "Structure réglementaire AMMC Afriquia Gaz, tableau25, décembre2016. Taux historique repris par hypothèse pour 2023; TVA sur prix fort avant compensation.",
+    "retail_margin_dh_t": "Bouteilles >5kg, barème2016. Référence de calcul, pas marge nationale2023 observée.",
+    "margins": "Total réconcilié par résidu; ventilation commerce/transport suivant CD0. Ce résidu absorbe aussi les écarts de valorisation des sources.",
+    "stock": "BUT stocks=0 par convention. Écart volume import/consommation non interprété comme stock observé.",
+    "tourism": "Structure OCDE tourisme récepteur2014, transport inclut des composantes non isolées. Niveau2023 contrôlé par U99.",
+    "outbound": "Proxy dépenses ENNVM transport ferroviaire aérien maritime plus vacances à forfait; pas observation de voyages à l’étranger."
+  }
+}

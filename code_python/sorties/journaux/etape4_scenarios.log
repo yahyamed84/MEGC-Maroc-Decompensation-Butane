@@ -1,0 +1,117 @@
+==============================================================================
+0. Taux du butane et paramètres
+==============================================================================
+  [OK         ] central    S0        tticO = t - s ; s > 0 ; t > 0 : tticO -0.604625 ; s 0.706382 ; t 0.101757 (attendu t - s = tticO) Butane!C14 = 16737.0, C42 = 2411.023, C43 = -14325.977
+  [OK         ] central    S0        recalibrer_les(PAR) = calibration de exter.py : 0.0e+00 (attendu < 1e-12) valide la fonction utilisée pour C1 et les anciennes élasticités
+
+--- central : tests de base (S0, carré, homogénéité) ---
+  [OK         ] central    S0        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.5e-08 ; 0.0e+00 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 0 itération(s) ; résidu max sur EQ64(ppr)
+  [OK         ] central    S0        réplication : variables = niveaux de base : 0.0e+00 (attendu < 1e-06) pire : C(agr.hr40) ; 1183 valeurs
+  [OK         ] central    homogénéité e x 2 : prix et valeurs x 2, volumes inchangés ; LEON relatif : 8.7e-10 ; LEON relatif 1.3e-11 ; Solved ; 975 x 975 (attendu < 1e-06 ; < 1e-08) 1174 valeurs hors LEON ; pire PE(min)
+  [OK         ] central    S0        EV = 0 en S0 et dans le cas synthétique (prix et CTH x 2) : 0.0e+00 ; 2.9e-11 (attendu < 1e-06) 
+  [OK         ] central    homogénéité EV / CTHO = 0 sur la solution d'homogénéité : 1.1e-12 (attendu < 1e-06) Critère relatif validé : avec e x 2, PC = 2.PC0 et CTH = 2.CTH0 ; comme somme_i gamma_LES(i,h) = 1, EV = (1/2)^1 x 2 (CTH0 - somme PC0.CMIN) - (CTH0 - somme PC0.CMIN) = 0 exactement ; tout écart est du bruit numérique proportionnel au budget du ménage, d'où EV / CTHO
+
+==============================================================================
+1. Scénarios centraux
+==============================================================================
+  [OK         ] central    S1        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.5e-09 ; 1.7e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 2 itération(s) ; résidu max sur EQ63(ind)
+  [OK         ] central    S1        ASDT = 0 et ASD(isbl) = 0 : 0.0e+00 ; 0.0e+00 (attendu 0) 
+  [OK         ] central    S2        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.8e-08 ; 1.1e-09 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 2 itération(s) ; résidu max sur EQ62(agr)
+  [OK         ] central    S2        ASDT = 0 et ASD(isbl) = 0 : 0.0e+00 ; 0.0e+00 (attendu 0) 
+  [OK         ] central    S3        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.4e-09 ; 1.3e-12 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ73(cap,ser)
+  [OK         ] central    S3        ASDT = 0 et ASD(isbl) = 0 : 0.0e+00 ; 0.0e+00 (attendu 0) 
+  [OK         ] central    S4        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.7e-09 ; 1.6e-11 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ12(hr40)
+  [OK         ] central    S4        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] central    S4        somme ASD(h) = ASDT ; somme part = 1 : 1.8e-12 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] central    S4        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (hr60, hu60, isbl) (attendu 0) 
+  [OK         ] central    S5        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.2e-09 ; 1.2e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(ser)
+  [OK         ] central    S5        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] central    S5        somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] central    S5        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (isbl) (attendu 0) 
+  [OK         ] central    S4_perte  statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.6e-09 ; 1.1e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ93()
+  [OK         ] central    S4_perte  SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] central    S4_perte  somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] central    S4_perte  ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (isbl) (attendu 0) 
+
+==============================================================================
+2. Avant / après (élasticités v1)
+==============================================================================
+
+--- eta_v1 : tests de base (S0, carré, homogénéité) ---
+  [OK         ] eta_v1     S0        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.5e-08 ; 0.0e+00 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 0 itération(s) ; résidu max sur EQ64(ppr)
+  [OK         ] eta_v1     S0        réplication : variables = niveaux de base : 0.0e+00 (attendu < 1e-06) pire : C(agr.hr40) ; 1183 valeurs
+  [OK         ] eta_v1     homogénéité e x 2 : prix et valeurs x 2, volumes inchangés ; LEON relatif : 2.1e-13 ; LEON relatif 7.5e-15 ; Solved ; 975 x 975 (attendu < 1e-06 ; < 1e-08) 1174 valeurs hors LEON ; pire DS(ppr.ppr)
+  [OK         ] eta_v1     S0        EV = 0 en S0 et dans le cas synthétique (prix et CTH x 2) : 0.0e+00 ; 2.9e-11 (attendu < 1e-06) 
+  [OK         ] eta_v1     homogénéité EV / CTHO = 0 sur la solution d'homogénéité : 1.7e-15 (attendu < 1e-06) Critère relatif validé : avec e x 2, PC = 2.PC0 et CTH = 2.CTH0 ; comme somme_i gamma_LES(i,h) = 1, EV = (1/2)^1 x 2 (CTH0 - somme PC0.CMIN) - (CTH0 - somme PC0.CMIN) = 0 exactement ; tout écart est du bruit numérique proportionnel au budget du ménage, d'où EV / CTHO
+  [OK         ] eta_v1     S3        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.1e-09 ; 7.6e-11 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ60(ind,ind)
+  [OK         ] eta_v1     S3        ASDT = 0 et ASD(isbl) = 0 : 0.0e+00 ; 0.0e+00 (attendu 0) 
+  [OK         ] eta_v1     S4        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.6e-09 ; 2.9e-11 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(ser)
+  [OK         ] eta_v1     S4        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] eta_v1     S4        somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] eta_v1     S4        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (hr60, hu60, isbl) (attendu 0) 
+  [OK         ] eta_v1     S5        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.5e-09 ; 5.2e-11 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(ind)
+  [OK         ] eta_v1     S5        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] eta_v1     S5        somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] eta_v1     S5        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (isbl) (attendu 0) 
+
+==============================================================================
+3. Indicateurs et classeur
+==============================================================================
+  [OK         ] central    tous      Tableaux_rapport = feuilles détaillées (recalcul indépendant) : 1.8e-12 (attendu < 1e-9) F2
+
+==============================================================================
+Cohérence économique
+==============================================================================
+  [OK         ] central    S1-S3     demande totale de butane décroissante : 16 406 > 16 186 > 15 921 > 15 639 (attendu décroissante) 
+  [OK         ] central    S1-S3     subvention payée décroissante (S3 = 0) : 16 737 > 14 201 > 9 421 > -0 (attendu décroissante) 
+  [OK         ] central    S1-S3     SG croissante : 46 198 < 48 446 < 52 598 < 60 649 (attendu croissante) 
+  [OK         ] central    S1        EV < 0 pour les 4 groupes sans recyclage : HR40 -158 ; HR60 -425 ; HU40 -319 ; HU60 -719 (attendu < 0) 
+  [OK         ] central    S2        EV < 0 pour les 4 groupes sans recyclage : HR40 -466 ; HR60 -1 256 ; HU40 -944 ; HU60 -2 146 (attendu < 0) 
+  [OK         ] central    S3        EV < 0 pour les 4 groupes sans recyclage : HR40 -1 082 ; HR60 -2 933 ; HU40 -2 211 ; HU60 -5 068 (attendu < 0) 
+  [OK         ] central    S1        élasticité-prix implicite de la demande de butane des ménages : -0.084 (-2.10 % / +24.99 %) (attendu pour information : -0.2) Verme et El-Massnaoui (2015) ; LES : élasticités ENNVM, Frisch -3,54 (littérature)
+  [OK         ] central    S2        élasticité-prix implicite de la demande de butane des ménages : -0.060 (-4.51 % / +74.95 %) (attendu pour information : -0.2) Verme et El-Massnaoui (2015) ; LES : élasticités ENNVM, Frisch -3,54 (littérature)
+  [OK         ] central    S3        élasticité-prix implicite de la demande de butane des ménages : -0.038 (-6.75 % / +178.44 %) (attendu pour information : -0.2) Verme et El-Massnaoui (2015) ; LES : élasticités ENNVM, Frisch -3,54 (littérature)
+  [OK         ] central    S4        élasticité-prix implicite de la demande de butane des ménages : -0.036 (-6.39 % / +178.70 %) (attendu pour information : -0.2) Verme et El-Massnaoui (2015) ; LES : élasticités ENNVM, Frisch -3,54 (littérature)
+  [OK         ] central    S5        élasticité-prix implicite de la demande de butane des ménages : -0.036 (-6.50 % / +178.65 %) (attendu pour information : -0.2) Verme et El-Massnaoui (2015) ; LES : élasticités ENNVM, Frisch -3,54 (littérature)
+  [OK         ] central    S4_perte  élasticité-prix implicite de la demande de butane des ménages : -0.036 (-6.50 % / +178.65 %) (attendu pour information : -0.2) Verme et El-Massnaoui (2015) ; LES : élasticités ENNVM, Frisch -3,54 (littérature)
+  [INFO       ] central    S3        Gain d'épargne publique inférieur à la subvention économisée : dSG 14 451 ; subvention économisée 16 737 ; hausse des transferts publics 2 317
+                Les transferts de l'État sont indexés sur PIXCON (EQ50, eta = 1) ; G est fixe en valeur nominale.
+  [INFO       ] central    S1-S5     PIB réel aux prix du marché en baisse, PIB réel aux prix de base stable : S3 : GDP_MP_REAL -0.519 % ; GDP_BP_REAL +0.006 %
+                GDP_MP_REAL = GDP_MP / PIXCON (EQ97) : effet de déflateur ; l'indicateur principal est le PIB réel aux prix de base (D3).
+  [OK         ] central    S4        décomposition de ASDT - subvention économisée (budget de l'État) : -5.8e-11 (attendu < 1e-06) identité comptable EQ22 + EQ43
+  [INFO       ] central    S4        ASD totale et subvention économisée (ASD exonérée d'IR et de versements) : ASDT - subvention économisée = -1 310 MDH
+                Après exonération, l'ASD totale devient inférieure à la subvention économisée. Avec SG = SGO et G fixe, l'écart est exactement : transferts publics hors ASD, indexés sur PIXCON (signe -) -2 833 ; impôts sur les produits hors subvention du butane (taxes sur la dépense, dont celle de l'ASD) +603 ; versements des ménages à l'État +442 ; autres transferts reçus par l'État +256 ; impôt sur le revenu des ménages +208 ; impôts sur la production +35 ; impôt sur les sociétés -13 ; revenus du capital de l'État -8.
+  [OK         ] central    S5        décomposition de ASDT - subvention économisée (budget de l'État) : -1.5e-11 (attendu < 1e-06) identité comptable EQ22 + EQ43
+  [INFO       ] central    S5        ASD totale et subvention économisée (ASD exonérée d'IR et de versements) : ASDT - subvention économisée = -1 506 MDH
+                Après exonération, l'ASD totale devient inférieure à la subvention économisée. Avec SG = SGO et G fixe, l'écart est exactement : transferts publics hors ASD, indexés sur PIXCON (signe -) -2 741 ; impôts sur les produits hors subvention du butane (taxes sur la dépense, dont celle de l'ASD) +509 ; versements des ménages à l'État +391 ; autres transferts reçus par l'État +227 ; impôt sur le revenu des ménages +183 ; impôt sur les sociétés -66 ; revenus du capital de l'État -39 ; impôts sur la production +30.
+  [OK         ] central    S4_perte  décomposition de ASDT - subvention économisée (budget de l'État) : -3.6e-11 (attendu < 1e-06) identité comptable EQ22 + EQ43
+  [INFO       ] central    S4_perte  ASD totale et subvention économisée (ASD exonérée d'IR et de versements) : ASDT - subvention économisée = -1 513 MDH
+                Après exonération, l'ASD totale devient inférieure à la subvention économisée. Avec SG = SGO et G fixe, l'écart est exactement : transferts publics hors ASD, indexés sur PIXCON (signe -) -2 738 ; impôts sur les produits hors subvention du butane (taxes sur la dépense, dont celle de l'ASD) +506 ; versements des ménages à l'État +389 ; autres transferts reçus par l'État +226 ; impôt sur le revenu des ménages +182 ; impôt sur les sociétés -68 ; revenus du capital de l'État -40 ; impôts sur la production +29.
+  [INFO       ] central    S1-S5     Demande intermédiaire de butane presque insensible au prix : S3 : DI(but,agr) -1.74 % ; PD(agr) +2.28 %
+                Consommations intermédiaires en Leontief (EQ9) : pas de substitution.
+  [INFO       ] central    S4/S5     Classement selon la pondération du bien-être : pondéré : S4 > S5 > S4_perte ; non pondéré : S4_perte > S5 > S4
+                Atkinson epsilon = 1 : un dirham reçu par un ménage deux fois plus pauvre compte deux fois plus.
+
+Écrit : sorties\resultats_scenarios.xlsx
+                                                                                          S1       S2        S3        S4        S5  S4_perte
+Indicateur                                                                                                                                   
+Prix de la bonbonne implicite (DH)                                                     50.00    70.00    111.46    111.46    111.46    111.46
+Subvention au butane payée (MDH)                                                    14200.79  9421.11     -0.00     -0.00     -0.00     -0.00
+Subvention économisée (MDH)                                                          2536.21  7315.89  16737.00  16737.00  16737.00  16737.00
+ASD totale ASDT (MDH)                                                                   0.00     0.00      0.00  15427.08  15230.58  15223.72
+Demande de butane des ménages (var. %)                                                 -2.10    -4.51     -6.75     -6.39     -6.50     -6.50
+Épargne publique SG (var. %)                                                            4.87    13.85     31.28      0.00      0.00      0.00
+PIB réel aux prix de base (var. %) - indicateur principal                               0.00     0.00      0.01      0.00      0.00      0.00
+PIB réel aux prix du marché (var. %) - déflaté par l'IPC, qui monte avec le butane     -0.06    -0.20     -0.52     -0.52     -0.53     -0.53
+IPC PIXCON (var. %)                                                                     0.21     0.61      1.42      1.73      1.68      1.68
+FBCF réelle (var. %)                                                                    0.59     1.68      3.78      0.73      0.56      0.55
+EV HR40 (% de la consommation de base)                                                 -0.36    -1.05     -2.45      7.70      0.83      0.44
+EV HR60 (% de la consommation de base)                                                 -0.26    -0.78     -1.81     -1.81      0.13      0.42
+EV HU40 (% de la consommation de base)                                                 -0.27    -0.79     -1.86      4.93      0.33      0.11
+EV HU60 (% de la consommation de base)                                                 -0.13    -0.38     -0.89     -0.90      0.09      0.09
+EV HR40 (DH par ménage et par an)                                                    -156.84  -461.63  -1072.02   3372.96    364.34    192.17
+EV HR60 (DH par ménage et par an)                                                    -203.05  -600.43  -1402.03  -1401.67    102.21    328.11
+EV HU40 (DH par ménage et par an)                                                    -157.96  -467.77  -1095.01   2906.85    195.78     65.04
+EV HU60 (DH par ménage et par an)                                                    -173.05  -516.52  -1219.67  -1235.93    118.31    119.88
+Bien-être pondéré W des 4 groupes (MDH)                                             -1907.21 -5651.11 -13231.19   9838.02   2070.12   1849.91
+Somme non pondérée des EV des 4 groupes (MDH)                                       -1620.99 -4812.46 -11293.29   1205.05   1468.34   1509.74

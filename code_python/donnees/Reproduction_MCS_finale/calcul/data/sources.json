@@ -1,0 +1,128 @@
+[
+  [
+    "MCS_SOURCE",
+    "HCP",
+    "MCS 2023 base 2014",
+    "2023",
+    "MCS2023B14.xlsx fourni",
+    "Tous comptes; CD0 ligne12 colonneI; U99 ligne34 colonneAE",
+    "Niveaux nationaux intangibles"
+  ],
+  [
+    "TRE_2023",
+    "HCP",
+    "Comptes nationaux provisoires 2025 base 2014",
+    "2023",
+    "https://www.hcp.ma/file/248119/",
+    "TRE 2023 p29 PDF30; CD0 ressources",
+    "Détail TVA7135; D31−19237; autres18972; droits55"
+  ],
+  [
+    "ENNVM",
+    "HCP",
+    "Tabulation ENNVM 2022 2023",
+    "2022/23",
+    "Classeur ENNVM fourni",
+    "G452; transport ferroviaire aérien maritime; G098 forfaits",
+    "Profils par décile local, pas valeurs nationales comptables"
+  ],
+  [
+    "BUT_IM",
+    "Banque mondiale et UN Comtrade",
+    "WITS HS271113 Maroc importations",
+    "2023",
+    "https://wits.worldbank.org/trade/comtrade/en/country/MAR/year/2023/tradeflow/Imports/partner/ALL/product/271113",
+    "World 1619323.46 milliers USD; 2762030000kg",
+    "Butanes liquéfiés; propane271112 exclu"
+  ],
+  [
+    "BUT_EX",
+    "Banque mondiale et UN Comtrade",
+    "WITS HS271113 Maroc exportations",
+    "2023",
+    "https://wits.worldbank.org/trade/comtrade/en/country/MAR/year/2023/tradeflow/Exports/partner/ALL/product/271113",
+    "World 0.95 milliers USD;184kg",
+    "Export minime conservé"
+  ],
+  [
+    "FX",
+    "Banque mondiale IMF IFS",
+    "PA.NUS.FCRF MAR",
+    "2023",
+    "https://api.worldbank.org/v2/country/MAR/indicator/PA.NUS.FCRF?date=2023&format=json",
+    "10.1314260970897 MAD/USD; moyenne annuelle",
+    "Conversion approximative, pas pondération des jours d’importation"
+  ],
+  [
+    "SUB",
+    "MEF Direction du Budget",
+    "Rapport d’activité 2023",
+    "2023",
+    "https://www.finances.gov.ma/Publication/db/2024/Rapport-direction-Budget2023.pdf",
+    "p35; charge butane16.737milliards DH",
+    "Raccordement au D31 SNA supposé; reliquat PPR2500MDH"
+  ],
+  [
+    "Q",
+    "MEF Direction du Budget",
+    "Rapport sur la compensation PLF2026",
+    "2023",
+    "https://www.finances.gov.ma/Publication/db/2026/Rapport-Compensation_Fr.pdf",
+    "Consommation2023:234.2millions équivalents12kg",
+    "Valeur acheteur estimée par prix×volume; pas consommation finale S14 directement observée"
+  ],
+  [
+    "PRICE",
+    "HCP et ministère de la Transition énergétique",
+    "Annuaire statistique prix du butane",
+    "2023",
+    "https://www.hcp.ma/file/247383/",
+    "Tableau17-24 p560;3333.33DH/t",
+    "Équivalent40DH12kg; prix réglementé hors suppléments éventuels"
+  ],
+  [
+    "USE",
+    "Cour des comptes",
+    "Rapport sur le système de compensation",
+    "2014",
+    "https://www.courdescomptes.ma/wp-content/uploads/2023/01/RapportSystemeCompensationMaroc_2014_Fr.pdf",
+    "p38 paragraphe206;59%ménages39%agriculture2%autres",
+    "Structure ancienne; reprise2023 hypothétique"
+  ],
+  [
+    "VAT",
+    "AMMC Afriquia Gaz MEMEE",
+    "Dossier information mise à jour2016",
+    "2016",
+    "https://www.ammc.ma/sites/default/files/NI_MAJ_AFG_2016.pdf",
+    "p76 tableau25;TVA prix fort10%;TIC46DH/t;détail205.83DH/t charges>5kg",
+    "Barème historique et proxy de valorisation; déductibilité2023 inconnue"
+  ],
+  [
+    "TOUR",
+    "OCDE",
+    "Tendances et politiques du tourisme2024 profil Maroc",
+    "Structure2014",
+    "https://www.oecd.org/fr/publications/tendances-et-politiques-du-tourisme-de-l-ocde-2024-version-abregee_5efe3a55-fr/full-report/component-15.html",
+    "Consommation tourisme intérieur; colonne tourisme récepteur73508MDH",
+    "Profil ancien; couverture transport à tester, niveau2023 imposé par U99"
+  ],
+  [
+    "PRIOR",
+    "Projet MEGC",
+    "Désagrégation S14 phase précédente",
+    "2026-11-06",
+    "MCS2023_S14_desagregee.xlsx et Rapport_desagregation_S14.pdf",
+    "HR40 HR60 HU40 HU60; revenus et transferts estimés",
+    "S15 distinct; épargne et financement soldes comptables; pas groupes ASD"
+  ],
+  [
+    "CADRAGE",
+    "Cours et projet",
+    "Cadrage MEGC butane et EXTER PEP1",
+    "2026",
+    "Cadrage_MEGC_butane.pdf;02-MEG_Exter.gms",
+    "Proposition10branches11produits; BUT sans activité domestique",
+    "Adaptation12produits séparant voyages importés privilégiée;11produits fournie en variante"
+  ]
+]

@@ -1,0 +1,39 @@
+MCS écrite dans MCS_PEP_2023_v2.xlsx ; plage à lire : A4:AW52 (47 comptes, 444 cellules non nulles)
+  source équilibrée à 2.3e-10 ; identique au CSV à 1.2e-10
+  Production (prix de base)                                  2 516 189,000
+  Consommations intermédiaires                               1 176 031,000
+  PIB optique production                                     1 485 635,000
+  PIB optique revenus (L + K + TIP + TI + TM)                1 485 635,000
+  PIB optique dépenses (C + G + FBCF + VSTK + X - M)         1 485 635,000
+  Rémunération du travail                                      450 243,000
+  Revenu du capital                                            879 959,000
+  Autres impôts nets sur la production (TIP)                     9 956,000
+  Impôts nets sur les produits (TI + TM)                       145 477,000
+  Consommation finale HR40                                      44 200,273
+  Consommation finale HR60                                     161 607,164
+  Consommation finale HU40                                     118 942,374
+  Consommation finale HU60                                     570 253,189
+  Consommation finale ISBL                                      12 684,000
+  Consommation finale GVT                                      270 257,000
+  Consommation des 4 groupes S14                               895 003,000
+  FBCF                                                         371 176,000
+  Variation de stocks                                           59 115,000
+  Exportations (hors réexportations)                           621 457,253
+  Importations (hors réexportations)                           744 057,253
+  Épargne HR40                                                   4 127,352
+  Épargne HR60                                                   4 527,082
+  Épargne HU40                                                  25 487,940
+  Épargne HU60                                                  75 417,625
+  Épargne ISBL                                                   3 478,000
+  Épargne FIRM                                                 255 544,000
+  Épargne GVT                                                   46 198,000
+  Épargne ROW                                                   15 511,000
+  Épargne totale (y c. RDM)                                    430 291,000
+  Investissement total (FBCF + VSTK)                           430 291,000
+  Écart épargne - investissement                                     0,000
+  cellules négatives :
+    AG,TI x I,BUT = -14 325,977
+    AG,TI x I,AGR = -4 497,679
+    I,CTR x I,SER = -1 109,000
+    I,SER x OTH,VSTK = -15,000
+  valeurs PAR « À VALIDER » : 63

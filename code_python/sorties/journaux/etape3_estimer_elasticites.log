@@ -1,0 +1,39 @@
+  Deciles_sources = tabulation ENNVM du HCP (toutes les cellules)             écart max 0.0e+00
+  Moyennes de groupe reconstruites = profils S14 (Raccordement_MCS)           écart max 1.4e-12
+  Moyennes gaz et voyages = profils_ennvm.json (clés de compute_mcs.py)       écart max 5.7e-14
+
+Élasticités-revenu estimées (eta retenue) :
+Groupe     hr40   hr60   hu40   hu60
+Produit                             
+agr       0.959  0.776  0.769  0.647
+min         NaN    NaN    NaN    NaN
+iaa       0.982  0.911  0.959  0.790
+ind       1.133  1.105  1.055  1.181
+ppr       2.685  1.892  2.614  1.745
+but       0.484  0.491  0.341  0.294
+ene       0.676  0.920  0.605  0.679
+btp       2.906  2.201  2.281  1.596
+ctr       0.962  1.033  1.412  1.013
+ser       0.940  1.072  1.044  1.085
+snm       1.670  1.377  1.881  1.302
+tour_ext  2.799  2.571  1.576  1.876
+
+Forme retenue : {'non estimé': 4, 'quadratique': 44}
+
+Agrégation d'Engel (avant correction ; exter.py normalise déjà) :
+Groupe  Somme avant correction  Écart  Facteur appliqué par exter.py Produits consommés sans estimation
+  HR40                  1.0352 0.0352                         0.9660                              aucun
+  HR60                  1.0164 0.0164                         0.9839                              aucun
+  HU40                  1.0102 0.0102                         0.9899                              aucun
+  HU60                  1.0260 0.0260                         0.9747                              aucun
+
+Contrôles :
+                                     Contrôle   Valeur Attendu OK
+       eta > 0 pour tous les produits estimés 0.294369     > 0 OK
+                 eta < 1 pour AGR, IAA et BUT 0.982301     < 1 OK
+                        eta > 1 pour TOUR_EXT 1.575575     > 1 OK
+                               aucune eta > 3 2.906208    <= 3 OK
+écart à l'agrégation d'Engel avant correction 0.035205   < 15% OK
+           produits consommés sans estimation 0.000000   aucun OK
+
+Élasticités écrites dans MCS_PEP_2023_v2.xlsx (PAR, bloc PARAG ; feuille Elasticites_ENNVM).

@@ -1,0 +1,138 @@
+
+--- central : tests de base (S0, carré, homogénéité) ---
+  [OK         ] central    S0        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.5e-08 ; 0.0e+00 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 0 itération(s) ; résidu max sur EQ64(ppr)
+  [OK         ] central    S0        réplication : variables = niveaux de base : 0.0e+00 (attendu < 1e-06) pire : C(agr.hr40) ; 1183 valeurs
+  [OK         ] central    homogénéité e x 2 : prix et valeurs x 2, volumes inchangés ; LEON relatif : 8.7e-10 ; LEON relatif 1.3e-11 ; Solved ; 975 x 975 (attendu < 1e-06 ; < 1e-08) 1174 valeurs hors LEON ; pire PE(min)
+  [OK         ] central    S0        EV = 0 en S0 et dans le cas synthétique (prix et CTH x 2) : 0.0e+00 ; 2.9e-11 (attendu < 1e-06) 
+  [OK         ] central    homogénéité EV / CTHO = 0 sur la solution d'homogénéité : 1.1e-12 (attendu < 1e-06) Critère relatif validé : avec e x 2, PC = 2.PC0 et CTH = 2.CTH0 ; comme somme_i gamma_LES(i,h) = 1, EV = (1/2)^1 x 2 (CTH0 - somme PC0.CMIN) - (CTH0 - somme PC0.CMIN) = 0 exactement ; tout écart est du bruit numérique proportionnel au budget du ménage, d'où EV / CTHO
+  [OK         ] central    S3        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.4e-09 ; 1.3e-12 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ73(cap,ser)
+  [OK         ] central    S3        ASDT = 0 et ASD(isbl) = 0 : 0.0e+00 ; 0.0e+00 (attendu 0) 
+  [OK         ] central    S4        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.7e-09 ; 1.6e-11 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ12(hr40)
+  [OK         ] central    S4        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] central    S4        somme ASD(h) = ASDT ; somme part = 1 : 1.8e-12 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] central    S4        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (hr60, hu60, isbl) (attendu 0) 
+  [OK         ] central    S5        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.2e-09 ; 1.2e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(ser)
+  [OK         ] central    S5        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] central    S5        somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] central    S5        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (isbl) (attendu 0) 
+  [OK         ] central    S4_perte  statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.6e-09 ; 1.1e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ93()
+  [OK         ] central    S4_perte  SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] central    S4_perte  somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] central    S4_perte  ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (isbl) (attendu 0) 
+
+--- C1_F_bas : tests de base (S0, carré, homogénéité) ---
+  [OK         ] C1_F_bas   S0        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.5e-08 ; 0.0e+00 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 0 itération(s) ; résidu max sur EQ64(ppr)
+  [OK         ] C1_F_bas   S0        réplication : variables = niveaux de base : 0.0e+00 (attendu < 1e-06) pire : C(agr.hr40) ; 1183 valeurs
+  [OK         ] C1_F_bas   homogénéité e x 2 : prix et valeurs x 2, volumes inchangés ; LEON relatif : 3.1e-10 ; LEON relatif 4.3e-11 ; Solved ; 975 x 975 (attendu < 1e-06 ; < 1e-08) 1174 valeurs hors LEON ; pire DS(agr.ctr)
+  [OK         ] C1_F_bas   S0        EV = 0 en S0 et dans le cas synthétique (prix et CTH x 2) : 0.0e+00 ; 5.8e-11 (attendu < 1e-06) 
+  [OK         ] C1_F_bas   homogénéité EV / CTHO = 0 sur la solution d'homogénéité : 4.8e-12 (attendu < 1e-06) Critère relatif validé : avec e x 2, PC = 2.PC0 et CTH = 2.CTH0 ; comme somme_i gamma_LES(i,h) = 1, EV = (1/2)^1 x 2 (CTH0 - somme PC0.CMIN) - (CTH0 - somme PC0.CMIN) = 0 exactement ; tout écart est du bruit numérique proportionnel au budget du ménage, d'où EV / CTHO
+  [INFO       ] C1_F_bas   base      CMIN < 0 pour des produits à élasticité > |Frisch| : HR40 : 4 produit(s), HR60 : 3 produit(s), HU40 : 4 produit(s), HU60 : 3 produit(s)
+                LES : CMIN > 0 exige sigma_Y normalisée < -Frisch ; borne de test, le modèle reste résolu
+  [OK         ] C1_F_bas   S3        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.3e-09 ; 1.3e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(ind)
+  [OK         ] C1_F_bas   S3        ASDT = 0 et ASD(isbl) = 0 : 0.0e+00 ; 0.0e+00 (attendu 0) 
+  [OK         ] C1_F_bas   S4        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 3.1e-09 ; 8.9e-11 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(ind)
+  [OK         ] C1_F_bas   S4        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] C1_F_bas   S4        somme ASD(h) = ASDT ; somme part = 1 : 1.8e-12 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] C1_F_bas   S4        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (hr60, hu60, isbl) (attendu 0) 
+  [OK         ] C1_F_bas   S5        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 1.6e-09 ; 1.5e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(ser)
+  [OK         ] C1_F_bas   S5        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] C1_F_bas   S5        somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] C1_F_bas   S5        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (isbl) (attendu 0) 
+
+--- C1_F_haut : tests de base (S0, carré, homogénéité) ---
+  [OK         ] C1_F_haut  S0        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.5e-08 ; 0.0e+00 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 0 itération(s) ; résidu max sur EQ64(ppr)
+  [OK         ] C1_F_haut  S0        réplication : variables = niveaux de base : 0.0e+00 (attendu < 1e-06) pire : C(agr.hr40) ; 1183 valeurs
+  [OK         ] C1_F_haut  homogénéité e x 2 : prix et valeurs x 2, volumes inchangés ; LEON relatif : 1.9e-11 ; LEON relatif 1.1e-14 ; Solved ; 975 x 975 (attendu < 1e-06 ; < 1e-08) 1174 valeurs hors LEON ; pire DS(btp.ser)
+  [OK         ] C1_F_haut  S0        EV = 0 en S0 et dans le cas synthétique (prix et CTH x 2) : 0.0e+00 ; 1.5e-11 (attendu < 1e-06) 
+  [OK         ] C1_F_haut  homogénéité EV / CTHO = 0 sur la solution d'homogénéité : 5.9e-15 (attendu < 1e-06) Critère relatif validé : avec e x 2, PC = 2.PC0 et CTH = 2.CTH0 ; comme somme_i gamma_LES(i,h) = 1, EV = (1/2)^1 x 2 (CTH0 - somme PC0.CMIN) - (CTH0 - somme PC0.CMIN) = 0 exactement ; tout écart est du bruit numérique proportionnel au budget du ménage, d'où EV / CTHO
+  [OK         ] C1_F_haut  S3        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 4.2e-09 ; 2.0e-12 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(btp)
+  [OK         ] C1_F_haut  S3        ASDT = 0 et ASD(isbl) = 0 : 0.0e+00 ; 0.0e+00 (attendu 0) 
+  [OK         ] C1_F_haut  S4        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 3.3e-09 ; 1.7e-12 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(agr)
+  [OK         ] C1_F_haut  S4        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] C1_F_haut  S4        somme ASD(h) = ASDT ; somme part = 1 : 1.8e-12 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] C1_F_haut  S4        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (hr60, hu60, isbl) (attendu 0) 
+  [OK         ] C1_F_haut  S5        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.2e-09 ; 8.0e-11 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ79(ctr)
+  [OK         ] C1_F_haut  S5        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] C1_F_haut  S5        somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] C1_F_haut  S5        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (isbl) (attendu 0) 
+
+--- C1_F_diff : tests de base (S0, carré, homogénéité) ---
+  [OK         ] C1_F_diff  S0        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.5e-08 ; 0.0e+00 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 0 itération(s) ; résidu max sur EQ64(ppr)
+  [OK         ] C1_F_diff  S0        réplication : variables = niveaux de base : 0.0e+00 (attendu < 1e-06) pire : C(agr.hr40) ; 1183 valeurs
+  [OK         ] C1_F_diff  homogénéité e x 2 : prix et valeurs x 2, volumes inchangés ; LEON relatif : 2.5e-09 ; LEON relatif 1.3e-12 ; Solved ; 975 x 975 (attendu < 1e-06 ; < 1e-08) 1174 valeurs hors LEON ; pire EX(ppr.ppr)
+  [OK         ] C1_F_diff  S0        EV = 0 en S0 et dans le cas synthétique (prix et CTH x 2) : 0.0e+00 ; 5.8e-11 (attendu < 1e-06) 
+  [OK         ] C1_F_diff  homogénéité EV / CTHO = 0 sur la solution d'homogénéité : 1.8e-10 (attendu < 1e-06) Critère relatif validé : avec e x 2, PC = 2.PC0 et CTH = 2.CTH0 ; comme somme_i gamma_LES(i,h) = 1, EV = (1/2)^1 x 2 (CTH0 - somme PC0.CMIN) - (CTH0 - somme PC0.CMIN) = 0 exactement ; tout écart est du bruit numérique proportionnel au budget du ménage, d'où EV / CTHO
+  [INFO       ] C1_F_diff  base      CMIN < 0 pour des produits à élasticité > |Frisch| : HR60 : 2 produit(s)
+                LES : CMIN > 0 exige sigma_Y normalisée < -Frisch ; borne de test, le modèle reste résolu
+  [OK         ] C1_F_diff  S3        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 3.5e-09 ; 1.1e-11 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(ene)
+  [OK         ] C1_F_diff  S3        ASDT = 0 et ASD(isbl) = 0 : 0.0e+00 ; 0.0e+00 (attendu 0) 
+  [OK         ] C1_F_diff  S4        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.2e-09 ; 7.9e-12 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ79(snm)
+  [OK         ] C1_F_diff  S4        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] C1_F_diff  S4        somme ASD(h) = ASDT ; somme part = 1 : 1.8e-12 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] C1_F_diff  S4        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (hr60, hu60, isbl) (attendu 0) 
+  [OK         ] C1_F_diff  S5        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.0e-09 ; 1.2e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(ser)
+  [OK         ] C1_F_diff  S5        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] C1_F_diff  S5        somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] C1_F_diff  S5        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (isbl) (attendu 0) 
+
+--- central (retour) : tests de base (S0, carré, homogénéité) ---
+  [OK         ] central (retour) S0        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.5e-08 ; 0.0e+00 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 0 itération(s) ; résidu max sur EQ64(ppr)
+  [OK         ] central (retour) S0        réplication : variables = niveaux de base : 0.0e+00 (attendu < 1e-06) pire : C(agr.hr40) ; 1183 valeurs
+  [OK         ] central (retour) homogénéité e x 2 : prix et valeurs x 2, volumes inchangés ; LEON relatif : 8.7e-10 ; LEON relatif 1.3e-11 ; Solved ; 975 x 975 (attendu < 1e-06 ; < 1e-08) 1174 valeurs hors LEON ; pire PE(min)
+  [OK         ] central (retour) S0        EV = 0 en S0 et dans le cas synthétique (prix et CTH x 2) : 0.0e+00 ; 2.9e-11 (attendu < 1e-06) 
+  [OK         ] central (retour) homogénéité EV / CTHO = 0 sur la solution d'homogénéité : 1.1e-12 (attendu < 1e-06) Critère relatif validé : avec e x 2, PC = 2.PC0 et CTH = 2.CTH0 ; comme somme_i gamma_LES(i,h) = 1, EV = (1/2)^1 x 2 (CTH0 - somme PC0.CMIN) - (CTH0 - somme PC0.CMIN) = 0 exactement ; tout écart est du bruit numérique proportionnel au budget du ménage, d'où EV / CTHO
+
+--- C3_kmob0 : tests de base (S0, carré, homogénéité) ---
+  [OK         ] C3_kmob0   S0        statut, carré, résidu, LEON relatif : Solved ; 965 x 965 ; 2.5e-08 ; 0.0e+00 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 0 itération(s) ; résidu max sur EQ64(ppr)
+  [OK         ] C3_kmob0   S0        réplication : variables = niveaux de base : 0.0e+00 (attendu < 1e-06) pire : C(agr.hr40) ; 1183 valeurs
+  [OK         ] C3_kmob0   homogénéité e x 2 : prix et valeurs x 2, volumes inchangés ; LEON relatif : 2.0e-09 ; LEON relatif 1.4e-12 ; Solved ; 965 x 965 (attendu < 1e-06 ; < 1e-08) 1173 valeurs hors LEON ; pire R(cap.ppr)
+  [OK         ] C3_kmob0   S0        EV = 0 en S0 et dans le cas synthétique (prix et CTH x 2) : 0.0e+00 ; 2.9e-11 (attendu < 1e-06) 
+  [OK         ] C3_kmob0   homogénéité EV / CTHO = 0 sur la solution d'homogénéité : 8.9e-13 (attendu < 1e-06) Critère relatif validé : avec e x 2, PC = 2.PC0 et CTH = 2.CTH0 ; comme somme_i gamma_LES(i,h) = 1, EV = (1/2)^1 x 2 (CTH0 - somme PC0.CMIN) - (CTH0 - somme PC0.CMIN) = 0 exactement ; tout écart est du bruit numérique proportionnel au budget du ménage, d'où EV / CTHO
+  [OK         ] C3_kmob0   S3        statut, carré, résidu, LEON relatif : Solved ; 965 x 965 ; 1.6e-09 ; 1.9e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(ene)
+  [OK         ] C3_kmob0   S3        ASDT = 0 et ASD(isbl) = 0 : 0.0e+00 ; 0.0e+00 (attendu 0) 
+  [OK         ] C3_kmob0   S4        statut, carré, résidu, LEON relatif : Solved ; 965 x 965 ; 8.1e-10 ; 1.7e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ58(agr)
+  [OK         ] C3_kmob0   S4        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] C3_kmob0   S4        somme ASD(h) = ASDT ; somme part = 1 : 1.8e-12 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] C3_kmob0   S4        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (hr60, hu60, isbl) (attendu 0) 
+  [OK         ] C3_kmob0   S5        statut, carré, résidu, LEON relatif : Solved ; 965 x 965 ; 2.0e-09 ; 1.9e-10 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ60(ser,ser)
+  [OK         ] C3_kmob0   S5        SG = SGO : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] C3_kmob0   S5        somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] C3_kmob0   S5        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (isbl) (attendu 0) 
+
+--- central (retour) : tests de base (S0, carré, homogénéité) ---
+  [OK         ] central (retour) S0        statut, carré, résidu, LEON relatif : Solved ; 975 x 975 ; 2.5e-08 ; 0.0e+00 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 0 itération(s) ; résidu max sur EQ64(ppr)
+  [OK         ] central (retour) S0        réplication : variables = niveaux de base : 0.0e+00 (attendu < 1e-06) pire : C(agr.hr40) ; 1183 valeurs
+  [OK         ] central (retour) homogénéité e x 2 : prix et valeurs x 2, volumes inchangés ; LEON relatif : 8.7e-10 ; LEON relatif 1.3e-11 ; Solved ; 975 x 975 (attendu < 1e-06 ; < 1e-08) 1174 valeurs hors LEON ; pire PE(min)
+  [OK         ] central (retour) S0        EV = 0 en S0 et dans le cas synthétique (prix et CTH x 2) : 0.0e+00 ; 2.9e-11 (attendu < 1e-06) 
+  [OK         ] central (retour) homogénéité EV / CTHO = 0 sur la solution d'homogénéité : 1.1e-12 (attendu < 1e-06) Critère relatif validé : avec e x 2, PC = 2.PC0 et CTH = 2.CTH0 ; comme somme_i gamma_LES(i,h) = 1, EV = (1/2)^1 x 2 (CTH0 - somme PC0.CMIN) - (CTH0 - somme PC0.CMIN) = 0 exactement ; tout écart est du bruit numérique proportionnel au budget du ménage, d'où EV / CTHO
+  [OK         ] C2_SGreel  S0        statut, carré, résidu, LEON relatif : Solved ; 976 x 976 ; 2.5e-08 ; 0.0e+00 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 0 itération(s) ; résidu max sur EQ64(ppr)
+  [OK         ] C2_SGreel  S0        réplication du second modèle (ASDT libre, sans choc) : 0.0e+00 ; ASDT 0.0e+00 (attendu < 1e-06) 
+  [OK         ] C2_SGreel  S4        statut, carré, résidu, LEON relatif : Solved ; 976 x 976 ; 3.0e-09 ; 5.3e-13 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ12(hr40)
+  [OK         ] C2_SGreel  S4        SG = SGO x PIXINV : 7.3e-12 (attendu < 1e-06) 
+  [OK         ] C2_SGreel  S4        somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] C2_SGreel  S4        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (hr60, hu60, isbl) (attendu 0) 
+  [OK         ] C2_SGreel  S5        statut, carré, résidu, LEON relatif : Solved ; 976 x 976 ; 2.1e-09 ; 4.7e-12 (attendu Solved ; carré ; < 1e-06 ; < 1e-08) 3 itération(s) ; résidu max sur EQ63(ind)
+  [OK         ] C2_SGreel  S5        SG = SGO x PIXINV : 0.0e+00 (attendu < 1e-06) 
+  [OK         ] C2_SGreel  S5        somme ASD(h) = ASDT ; somme part = 1 : 0.0e+00 ; 1.000000000000 (attendu < 1e-06 ; 1) 
+  [OK         ] C2_SGreel  S5        ASD nulle hors bénéficiaires (dont isbl) : 0.0e+00 (isbl) (attendu 0) 
+
+--- C4 : processus séparé (MCS régénérée) ---
+
+Écrit : sorties\sensibilite.xlsx
+Scénario Groupe        Unité  Central  Minimum (C1-C4)  Maximum (C1-C4) Variante du minimum Variante du maximum Signe stable  S4_perte (C5, autre règle de recyclage)
+      S4   HR40    % de CTHO     7.70             7.59             8.05           C1_F_haut            C1_F_bas          oui                                     0.44
+      S4   HR40 DH/ménage/an  3372.96          3324.64          3524.76           C1_F_haut            C1_F_bas          oui                                   192.17
+      S4   HR60    % de CTHO    -1.81            -1.85            -1.66           C1_F_haut            C3_kmob0          oui                                     0.42
+      S4   HR60 DH/ménage/an -1401.67         -1432.07         -1281.36           C1_F_haut            C3_kmob0          oui                                   328.11
+      S4   HU40    % de CTHO     4.93             4.87             5.15           C1_F_haut            C1_F_bas          oui                                     0.11
+      S4   HU40 DH/ménage/an  2906.85          2866.34          3033.54           C1_F_haut            C1_F_bas          oui                                    65.04
+      S4   HU60    % de CTHO    -0.90            -0.92            -0.85           C1_F_haut            C1_F_bas          oui                                     0.09
+      S4   HU60 DH/ménage/an -1235.93         -1256.55         -1168.87           C1_F_haut            C1_F_bas          oui                                   119.88
+      S5   HR40    % de CTHO     0.83             0.76             1.11           C1_F_haut            C3_kmob0          oui                                      NaN
+      S5   HR40 DH/ménage/an   364.34           331.51           485.50           C1_F_haut            C3_kmob0          oui                                      NaN
+      S5   HR60    % de CTHO     0.13             0.08             0.35           C1_F_haut            C3_kmob0          oui                                      NaN
+      S5   HR60 DH/ménage/an   102.21            63.30           271.59           C1_F_haut            C3_kmob0          oui                                      NaN
+      S5   HU40    % de CTHO     0.33             0.29             0.48           C1_F_haut            C3_kmob0          oui                                      NaN
+      S5   HU40 DH/ménage/an   195.78           169.20           281.11           C1_F_haut            C3_kmob0          oui                                      NaN
+      S5   HU60    % de CTHO     0.09             0.07             0.15           C1_F_haut            C1_F_bas          oui                                      NaN
+      S5   HU60 DH/ménage/an   118.31            90.05           208.14           C1_F_haut            C1_F_bas          oui                                      NaN
